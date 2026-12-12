@@ -36,11 +36,11 @@
         "locator": "Appendix F, subsection ten, pages 46 and 47, Equations F dot Ninety-three and F dot Ninety-four and the future-work passage at the top of page 47. Equations F dot Ninety and F dot Ninety-one define the moment bound and operator.",
         "path": "README.md",
         "prior_credit": "Monbroussou, Mamon, Landman, Grilo, Kukla and Kashefi posed the comparison in the future-work passage. Their spectral gap conjecture supplies the stochastic condition in that comparison.",
-        "revision": "17bea450d062349ed88c036052025711f6f43a6d",
-        "sha256": "b453ed7c8aa7183598833682fe7de124c05a5e03087f96f116fb9bab02817977"
+        "revision": "3cb308da656027ff3ed090193cd9d5a9e00cfe1a",
+        "sha256": "2ff078cea9340ac828009df45225ca27ef83f5dde0331c24e042608f815ee65a"
       },
       "state": "preparing",
-      "target_digest": "ef401a62fd54fcfb8f4ca123c003660a1cb43d04efb76bb6af9ddbdf94e2dbc6"
+      "target_digest": "3b7e524faf18442d9ecbf1260879d8197242d74c77382ad1ea367e17d7f7993d"
     }
   }
 }
