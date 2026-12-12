@@ -1,6 +1,6 @@
 import Mathlib
 
-open scoped BigOperators
+open scoped BigOperators Interval
 
 def wishpool_target_prop : Prop := by
   classical
@@ -30,7 +30,7 @@ def wishpool_target_prop : Prop := by
         entry p.1 q.1 * entry p.2.1 q.2.1 *
           entry p.2.2.1 q.2.2.1 * entry p.2.2.2 q.2.2.2
       Complex.ofReal
-        (intervalIntegral.integral integrand MeasureTheory.volume 0 (2 * Real.pi) /
+        ((∫ θ in (0 : ℝ)..(2 * Real.pi), integrand θ ∂MeasureTheory.volume) /
           (2 * Real.pi))
   let haarMoment (n k : ℕ) : Matrix (Quad n k) (Quad n k) ℂ :=
     let d : ℂ := Fintype.card (Config n k)
@@ -60,11 +60,11 @@ def wishpool_target_prop : Prop := by
             ((pattern n).map (momentGate (k := k) (fermionic n))).reverse.prod
           let difference := haarMoment n k - moment
           ∀ v : Quad n k → ℂ,
-            (∑ p, ‖(difference *ᵥ v) p‖ ^ 2) ≤
+            (∑ p, ‖(Matrix.mulVec difference v) p‖ ^ 2) ≤
               (Real.exp (-gap)) ^ 2 * (∑ p, ‖v p‖ ^ 2))
         ↔
         inversePolynomial (fun n gap => 2 ≤ n → k < n →
           let stochastic : Matrix (Config n k) (Config n k) ℂ :=
             ((pattern n).map (stochasticGate (k := k))).reverse.prod
           ∀ (μ : ℂ) (v : Config n k → ℂ), v ≠ 0 → (∑ s, v s) = 0 →
-            stochastic *ᵥ v = μ • v → ‖μ‖ ≤ 1 - gap))
+            Matrix.mulVec stochastic v = μ • v → ‖μ‖ ≤ 1 - gap))
