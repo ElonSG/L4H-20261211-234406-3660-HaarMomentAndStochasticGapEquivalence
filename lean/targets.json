@@ -24,6 +24,30 @@
           "value": "此问检验保持汉明重量的分束器电路中，计算基概率的快速混合是否刻画完整二阶矩向 Haar 二阶矩的收敛。"
         }
       },
+      "review": {
+        "boundary_cases": "The criteria range over qubit counts at least two and greater than the weight, so the sector has dimension at least two. The exponential norm bound covers a zero moment difference. Algebraic multiplicity determines the order of the eigenvalue moduli.",
+        "correspondence": {
+          "conclusion": "For every eligible family and fixed positive weight, the Haar moment criterion holds if and only if the stochastic spectral gap criterion holds. The two bounds have separately quantified witnesses.",
+          "correspondence": "The complex Haar average is the projection onto the two unitary invariant pairings. Squared Euclidean vector bounds encode its operator norm difference from the angle-averaged moment, and the nonconstant spectrum encodes the absolute gap.",
+          "definitions": "The target represents the fixed-weight sector by subsets, the gates by real rotation matrices, the two moments by their entries, and the stochastic gap by the spectrum on the zero-sum subspace.",
+          "hypotheses": "The comparison uses the connected families and polynomial pattern lengths from the spectral gap conjecture and the fixed-weight setting of the variance theorem. Every size uses a single gate type and the gate angles have independent uniform laws.",
+          "reviewer": "site-review-38kx0CFiSP_LJfvmLEmZ7mbsZ-5ZhLhgNztIW8GnFMc",
+          "scope": "The original authors ask for the equivalence in their future-work passage. The repetition scale question, the existence of polynomial-depth designs, and the spectral gap conjecture have their own statements in the article.",
+          "source_statement": "The future-work sentence at the end of the comparison in Appendix F, subsection ten asks whether the two displayed assumptions are equivalent for given beam splitter patterns."
+        },
+        "dependencies": "Mathlib supplies finite configurations and matrices, graph connectedness, real interval integration and exponential, and complex norms and scalar actions. The frozen proposition imports Mathlib.",
+        "domains": "The qubit count and fixed positive weight are natural numbers. For sizes above the weight with at least two qubits, the vector spaces are complex and are indexed by fixed-cardinality configurations or four copies of that index set.",
+        "evidence": {
+          "audit_sha256": "03bd64089a59844e58758c17c3faf5e94188730c7d825acbe094a57120b84c69",
+          "owner_pull_request": 2,
+          "proposal_sha256": "8631b6f9cbfd255731dcc333d290b545c24641aa21693302f7431f340d8eca7c"
+        },
+        "nonvacuity": "Paths of consecutive qubits give connected families of linear size. A fixed positive weight leaves infinitely many eligible sizes, and the corresponding sector has at least two basis states.",
+        "preparer": "site-publication-3cb308da656027ff3ed090193cd9d5a9e00cfe1a",
+        "reviewer": "site-review-38kx0CFiSP_LJfvmLEmZ7mbsZ-5ZhLhgNztIW8GnFMc",
+        "source_sha256": "2ff078cea9340ac828009df45225ca27ef83f5dde0331c24e042608f815ee65a",
+        "target_digest": "3b7e524faf18442d9ecbf1260879d8197242d74c77382ad1ea367e17d7f7993d"
+      },
       "source": {
         "authors": [
           "Léo Monbroussou",
@@ -39,7 +63,7 @@
         "revision": "3cb308da656027ff3ed090193cd9d5a9e00cfe1a",
         "sha256": "2ff078cea9340ac828009df45225ca27ef83f5dde0331c24e042608f815ee65a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3b7e524faf18442d9ecbf1260879d8197242d74c77382ad1ea367e17d7f7993d"
     }
   }
